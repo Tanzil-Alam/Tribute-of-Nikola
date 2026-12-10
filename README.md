@@ -21,3 +21,14 @@ This is a tribute of Nikola Tesla. Made for educational purposes. This is so sim
 15. Has a simple and good user interface
 16. Has a good user experience
 
+# Ai Use
+
+There is no AI use, 0%.
+
+# Author
+
+This Project is made by `Siyam - Hackclubber`. 
+
+# Contact
+
+Email: [itsnotxelite@gmail.com]
