@@ -43,3 +43,9 @@ Its totally free to update the project. You can just download the Zip file. By c
 # My Idea
 As a Fan Of Nikola Tesla, I like him!. So I made a tribute website for him.
 
+# To View Project
+
+Want to see the Demo or Preview? Go to - https://tanzil-alam.github.io/Tribute-of-Nikola/
+
+# Thanks
+Thanks to you for reviewing the project. Thanks to GitHub for making this project easy to host. Thanks to Hackclub for making this community great. 
