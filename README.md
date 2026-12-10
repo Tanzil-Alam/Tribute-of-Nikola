@@ -1,3 +1,23 @@
 # Tribute-of-Nikola
 This is a tribute of Nikola Tesla. Made for educational purposes. This is so simple to build. Just made to learn about Css and Html code. This is about Nikola Tesla, His Country and Other details. I Have also added his image and some other image for good looking. 
 
+# Features
+
+1. Biography of Nikola Tesla
+2. His Inventions
+3. His Country
+4. His Death
+5. His Life
+5. Has His Image
+6. His awards and achievements 
+7.  His Family life
+8. His birthplace 
+9. His childhood
+10. His education
+11. Has His Type of Image
+12. Has a clean background
+13. Has a good CSS Code
+14. Has a simple HTML Code
+15. Has a simple and good user interface
+16. Has a good user experience
+
