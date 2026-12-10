@@ -36,3 +36,10 @@ Email: [itsnotxelite@gmail.com]
 # Contributing
 
 Contributions are welcome! Please open an issue or submit a pull request.
+
+# Wanna Update ? (Setup)
+Its totally free to update the project. You can just download the Zip file. By clicking in the green code button and then Download Zip. Or You can Also use github desktop to clone respository. Or use the link to download.
+
+# My Idea
+As a Fan Of Nikola Tesla, I like him!. So I made a tribute website for him.
+
