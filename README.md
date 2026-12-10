@@ -32,3 +32,7 @@ This Project is made by `Siyam - Hackclubber`.
 # Contact
 
 Email: [itsnotxelite@gmail.com]
+
+# Contributing
+
+Contributions are welcome! Please open an issue or submit a pull request.
