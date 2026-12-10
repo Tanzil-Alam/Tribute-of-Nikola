@@ -1,3 +1,4 @@
 body {
     background-color: rgba(190, 187, 19, 0.6);
+    touch-action: pan-y;
 }
