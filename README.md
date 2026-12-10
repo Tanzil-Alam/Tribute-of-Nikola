@@ -47,5 +47,10 @@ As a Fan Of Nikola Tesla, I like him!. So I made a tribute website for him.
 
 Want to see the Demo or Preview? Go to - https://tanzil-alam.github.io/Tribute-of-Nikola/
 
+# Image
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2724cb34-1d83-4e6a-b3a6-1d0d26c712be" />
+
+
 # Thanks
 Thanks to you for reviewing the project. Thanks to GitHub for making this project easy to host. Thanks to Hackclub for making this community great. 
